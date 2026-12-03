@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wriai-review/slot",
+	"title": "Khối dữ liệu theme",
+	"category": "design",
+	"icon": "layout",
+	"description": "Khối tự lấy bài viết (điểm đánh giá, mục lục, top điểm cao, bảng xếp hạng...). Chọn loại khối ở cột phải.",
+	"textdomain": "wriai-review",
+	"attributes": {
+		"name": { "type": "string", "default": "top-picks" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"className": true,
+		"customClassName": true,
+		"html": false
+	},
+	"editorScript": "file:./editor.js"
+}

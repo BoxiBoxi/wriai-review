@@ -1,0 +1,49 @@
+<!-- wp:template-part {"slug":"header","area":"header","tagName":"div"} /-->
+
+<!-- wp:group {"tagName":"main","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:group {"align":"wide","className":"wrv-single wrv-blog","layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide wrv-single wrv-blog"><!-- wp:group {"className":"wrv-single-main","layout":{"type":"default"}} -->
+<div class="wp-block-group wrv-single-main"><!-- wp:group {"className":"wrv-blog-intro","layout":{"type":"default"}} -->
+<div class="wp-block-group wrv-blog-intro"><!-- wp:site-title {"level":1,"isLink":false,"className":"wrv-blog-title"} /-->
+
+<!-- wp:site-tagline {"className":"wrv-blog-tagline"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:query {"queryId":41,"query":{"perPage":8,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":false,"sticky":""},"className":"wrv-list wrv-list--blog"} -->
+<div class="wp-block-query wrv-list wrv-list--blog"><!-- wp:post-template -->
+<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"4/3"} /-->
+
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:post-terms {"term":"category","className":"wrv-card-cat"} /-->
+
+<!-- wp:post-title {"level":2,"isLink":true,"className":"wrv-card-title"} /-->
+
+<!-- wp:post-excerpt {"excerptLength":28,"className":"wrv-card-excerpt"} /-->
+
+<!-- wp:group {"className":"wrv-list-meta","layout":{"type":"flex","flexWrap":"wrap"},"style":{"spacing":{"blockGap":"8px"}}} -->
+<div class="wp-block-group wrv-list-meta"><!-- wp:post-author-name /-->
+
+<!-- wp:paragraph -->
+<p>·</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-date {"format":"d/m/Y"} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"}} -->
+<!-- wp:query-pagination-previous {"label":"Trước"} /-->
+
+<!-- wp:query-pagination-numbers /-->
+
+<!-- wp:query-pagination-next {"label":"Sau"} /-->
+<!-- /wp:query-pagination --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"sidebar","tagName":"aside","className":"wrv-single-side"} /--></div>
+<!-- /wp:group --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","area":"footer","tagName":"div"} /-->

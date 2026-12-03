@@ -1,0 +1,81 @@
+<!-- wp:template-part {"slug":"header","area":"header","tagName":"div"} /-->
+
+<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group"><!-- wp:group {"align":"full","className":"wrv-deal-hero","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"backgroundColor":"dark","textColor":"base","layout":{"type":"constrained","contentSize":"760px"}} -->
+<div class="wp-block-group alignfull wrv-deal-hero has-base-color has-dark-background-color has-text-color has-background" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:paragraph {"align":"center","className":"wrv-eyebrow"} -->
+<p class="has-text-align-center wrv-eyebrow">Review độc lập · Dùng thật trước khi viết</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"textAlign":"center","level":1,"className":"wrv-deal-title"} -->
+<h1 class="wp-block-heading has-text-align-center wrv-deal-title">Mua đúng ngay từ lần đầu</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","className":"wrv-deal-lead"} -->
+<p class="has-text-align-center wrv-deal-lead">So sánh điểm số, ưu nhược điểm và giá trên Shopee, Lazada, Tiki để chọn sản phẩm hợp túi tiền.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:search {"label":"Tìm sản phẩm","showLabel":false,"placeholder":"Bạn đang muốn mua gì? Ví dụ: robot hút bụi","buttonText":"Tìm","className":"wrv-deal-search"} /-->
+
+<!-- wp:wriai-review/slot {"name":"categories","metadata":{"name":"Chuyên mục (tự động)"}} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|40"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:group {"align":"wide","className":"wrv-section-head","layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide wrv-section-head"><!-- wp:paragraph {"className":"wrv-eyebrow"} -->
+<p class="wrv-eyebrow">Mua theo nhu cầu</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Bạn đang tìm loại nào?</h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:wriai-review/slot {"name":"cat-tiles","align":"wide","metadata":{"name":"Ô chuyên mục (tự động)"}} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:group {"align":"wide","className":"wrv-section-head","layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide wrv-section-head"><!-- wp:paragraph {"className":"wrv-eyebrow"} -->
+<p class="wrv-eyebrow">Bảng xếp hạng</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Điểm cao nhất tháng này</h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:wriai-review/slot {"name":"ranking","align":"wide","metadata":{"name":"Bảng xếp hạng (tự động)"}} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"backgroundColor":"surface","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-surface-background-color has-background" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:columns {"align":"wide","className":"wrv-deal-split","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|50"}}}} -->
+<div class="wp-block-columns alignwide wrv-deal-split"><!-- wp:column {"width":"66%"} -->
+<div class="wp-block-column" style="flex-basis:66%"><!-- wp:heading {"className":"wrv-section-title"} -->
+<h2 class="wp-block-heading wrv-section-title">Mới cập nhật</h2>
+<!-- /wp:heading -->
+
+<!-- wp:query {"queryId":31,"query":{"perPage":4,"pages":1,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":false,"sticky":"exclude"},"className":"wrv-list"} -->
+<div class="wp-block-query wrv-list"><!-- wp:post-template -->
+<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"3/2"} /-->
+
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:post-terms {"term":"category","className":"wrv-card-cat"} /-->
+
+<!-- wp:post-title {"level":3,"isLink":true,"className":"wrv-card-title"} /-->
+
+<!-- wp:post-excerpt {"excerptLength":20,"className":"wrv-card-excerpt"} /--></div>
+<!-- /wp:group -->
+<!-- /wp:post-template --></div>
+<!-- /wp:query --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"34%"} -->
+<div class="wp-block-column" style="flex-basis:34%"><!-- wp:wriai-review/slot {"name":"promo","metadata":{"name":"Banner (pattern \"Banner cột phải\")"}} /--></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:pattern {"slug":"wriai-review/home-method"} /--></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","area":"footer","tagName":"div"} /-->
